@@ -1,0 +1,5 @@
+{
+  "name": "Acoustic Guard: Urban Noise Monitor",
+  "description": "A real-time dashboard to monitor, classify, and analyze vehicle-generated noise pollution using simulated IoT sensor data. It helps identify noise hotspots, alert authorities, and provides data-driven insights for sustainable urban planning.",
+  "requestFramePermissions": []
+}
